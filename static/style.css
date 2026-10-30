@@ -1,0 +1,39 @@
+body{
+    background-color: #F5F7FB;
+}
+.bg-cover {
+    background-image:url('/media/bgcover.jpg')!important ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+     /* background-attachment: fixed; */
+    height: 100vh;
+}
+
+
+/* Login & Sign Up buttons */
+.btn-violet {
+    background-color: #C084FC;
+    color: #263859;
+    border: 1px solid #C084FC;
+}
+
+.btn-violet:hover {
+    background-color: #B56AF7;
+    color: #FFFFFF;
+    border-color: #B56AF7;
+}
+
+/* Other buttons */
+.btn-navy {
+    background-color: #344B70;
+    color: white;
+    border-color: #344B70;
+}
+
+.btn-navy:hover {
+    background-color: #263859;
+    color: white;
+    border-color: #263859;
+}
+

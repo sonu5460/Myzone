@@ -1,0 +1,38 @@
+{%extends 'Base/base.html'%}
+{% load crispy_forms_tags %}
+{% block title %}Login page{% endblock %}
+{% block content %}
+<div class="bg-cover">
+    <div class="container ">
+        <div class="row mt-5 pt-3">
+            <div class="col-md-5 ">
+                <div class="card my-3 shadow">
+                    <div class="card-body ">
+                        <h3 class="text-dark ">Login Page</h3>
+                        <hr class=" border-button border-light border-5`">
+                        {%if messages %}
+                        {% for message in messages %}
+                        <div class=" alert alert-info ">{{message}}</div>
+                        {% endfor %}
+                        {%endif%}
+                        <form action="" method="POST">
+                            {% csrf_token %}
+
+                            {{form|crispy}}
+                            <input type="submit" class="btn btn-violet btn-block w-100 " value="Login">
+                            <hr>
+                            <div class="text-center">
+                                <a href="{% url 'password_reset' %}">Forgot Password?</a>
+                            </div>
+                            <hr>
+                            <div class="text-center">
+                                <a class="btn btn-navy" href="{% url 'sign_up' %}">Create Account</a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{%endblock content%}
