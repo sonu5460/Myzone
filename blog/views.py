@@ -49,6 +49,9 @@ def post_detail(request,pk):
 @login_required
 def postupdate(request,pk):
     post=postmodel.objects.get(id=pk)
+    if post.Author != request.user:
+        return redirect('home')
+    
     if request.method=="POST":
         form=postupdateform(request.POST, instance=post)
         if form.is_valid():
@@ -66,7 +69,10 @@ def postupdate(request,pk):
 #post delete
 @login_required
 def postdelete(request,pk):
+
     post=postmodel.objects.get(id=pk)
+    if post.Author != request.user:
+        return redirect('home')
     if request.method=='POST':
          post.delete()
          return redirect('home')

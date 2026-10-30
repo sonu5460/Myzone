@@ -69,14 +69,7 @@ def profile(request,username):
             }
     return render(request,'users/profile.html', context)
 
-#change password
-def passwordchange(request):
-    if request.method=="POST":
-        form=PasswordChangeForm(request.POST)
-        if form.is_valid():
-            form.save()
-            return redirect('profile')
-        pass
+
 # logout view
 @login_required
 def logoutView(request):
