@@ -23,8 +23,8 @@ STATIC_DIRS=BASE_DIR/'static'
 # See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-xs@n7d=60e^$!#%9w#!zq3^98d+*b4=%jgquy8#j@0_v7djiwu'
-
+load_dotenv()
+SECRET_KEY = os.environ.get('SECRET_KEY')
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
