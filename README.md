@@ -1,0 +1,5 @@
+-Developed a dynamic blog application using Django, implementing database models and forms to manage users, blog posts, and comments.
+- Implemented user authentication features, including signup, login, logout, and email-based password reset functionality.
+- Created user profile management with profile image upload and profile update functionality.
+- Enabled authenticated users to create blog posts, publish content, and comment on posts.
+- Implemented author and commenter profile navigation, allowing users to view the profiles of post authors and commenters.
